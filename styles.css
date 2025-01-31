@@ -1,0 +1,160 @@
+:root {
+  --font-family: "Roboto", sans-serif;
+  --font-weight-md: 500;
+
+
+  --color-grey: #EEEFF1;
+  --color-light-grey: #F9F9F9;
+  --color-blue: #34547A;
+  --color-dark-gray: #727272;
+  --color-white: #FFFFFF;
+  --primary-letter-spacing: 1.5px;
+  --primary-line-height:26px;
+
+}
+
+ * {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--color-light-grey);
+}
+
+.header{
+    padding-block: 80px 140px ;
+}
+
+ .header__title{
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 79px;
+    margin-bottom: 60px;       
+    }
+
+    .text__description {
+    color: var(--color-dark-gray);
+    letter-spacing: 0.3px;
+    margin-bottom: 65px;   
+    max-width: 540px;
+    line-height: var(--primary-line-height);
+    }
+
+    .header__button{
+        border: 0;
+        background-color: var(--color-blue);
+        color: var(--color-white);
+        text-transform: uppercase;
+        letter-spacing: var(--primary-letter-spacing);
+        padding: 20px 41px;
+        line-height: var(--primary-line-height);
+        font-size: 16px;
+    }
+.navbar{
+    margin-bottom: 162px;
+}
+
+ .container {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: var(--primary-line-height);
+    width: min(100% - 40px, 1110px);
+    margin-inline: auto;
+ }
+
+.gray-bg{
+    background-color: var(--color-grey);
+}
+.blue-bg{
+    background-color: var(--color-blue);
+
+}
+
+ .navbar__list{
+    display: flex;
+    gap: 42px;
+    text-transform: uppercase;
+
+ }
+ .navbar__list li {
+    letter-spacing: var(--primary-letter-spacing);
+ }
+
+ .navbar__list-item--active{
+color: var(--color-blue);
+font-weight: var(--font-weight-md);
+ }
+
+ h2 {
+    font-weight: var(--font-weight-md);
+    font-size: 2rem;
+    line-height: 37px;
+
+ }
+ .about-me {
+    padding-block: 112px 100px;
+    text-align: center;
+ }
+
+ .about-me__description{
+    margin-top: 50px;
+    margin-inline: auto ;
+ }
+ 
+ .projects{
+
+   padding-block: 100px;
+ }
+
+ .projects__items{
+   display: flex;
+   gap: 45px;
+ }
+ 
+ .projects__item{
+ 
+    background: no-repeat url(project.svg);
+    padding-left: 70px;
+ }
+
+ .projects__item-title{
+   font-weight: var(--font-weight-md);
+   color: var(--color-white);
+   font-size: 21px;
+   line-height: 25px;
+ 
+ }
+ .projects__item-subtitle{
+   color: var(--color-white);
+   line-height: var(--primary-line-height);
+ }
+
+ .about-work{
+   text-align: center;
+   padding-block: 100px;
+ }
+
+ .about-work__content iframe{
+   width: 1110px;
+   height: 600px;
+ }
+
+ .footer {
+   padding-block: 50px;
+   color: var(--color-white);
+
+}
+
+.footer__name {
+   font-weight: var(--font-weight-md);
+   line-height: 25px;
+   font-size: 21px;
+   margin-bottom: 20px;
+}
+
+.footer__copyright {
+  
+   line-height: 21px;
+   font-size: 13px;
+}
